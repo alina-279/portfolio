@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Alina Hassan — Computer Science student, full-stack developer, and AI/web scraping enthusiast.">
+  <meta name="theme-color" content="#08090b">
+  <title>Alina Hassan — Software Developer</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="noise"></div>
+<header class="nav">
+  <a class="brand" href="#home" aria-label="Alina Hassan home">AH<span>.</span></a>
+  <nav class="desktop-nav" aria-label="Main navigation">
+    <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#github">GitHub</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="nav-actions">
+    <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">☼</button>
+    <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
+    <button id="menuToggle" class="menu-btn" aria-label="Open menu">☰</button>
+  </div>
+</header>
+<div id="mobileMenu" class="mobile-menu">
+  <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#github">GitHub</a><a href="#contact">Contact</a>
+</div>
+
+<main>
+<section id="home" class="hero section-pad">
+  <div class="hero-copy reveal">
+    <div class="status"><i></i> Available for opportunities</div>
+    <p class="eyebrow">COMPUTER SCIENCE · FULL-STACK · AI</p>
+    <h1>Building useful software,<br><em>one project at a time.</em></h1>
+    <p class="lead">I'm <strong>Alina Hassan</strong>, a Computer Science student at COMSATS University Islamabad. I build web applications, REST APIs, databases, and computer-vision projects.</p>
+    <div class="hero-actions">
+      <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
+      <a class="button ghost" href="mailto:alinahassan279@gmail.com">Get in touch</a>
+      <a class="button ghost" href="AlinaHassan_Resume_ATS.docx" download>Download CV ↓</a>
+    </div>
+    <div class="quick-facts"><span>📍 Rawalpindi, Pakistan</span><span>🎓 COMSATS University Islamabad</span><span>🗓 Class of 2027</span></div>
+  </div>
+  <div class="hero-visual reveal">
+    <div class="orb orb-a"></div><div class="orb orb-b"></div>
+    <div class="code-window">
+      <div class="window-bar"><span></span><span></span><span></span><label>developer_profile.py</label></div>
+      <pre><code><b>class</b> <i>Alina</i>:
+    focus = [
+      <mark>"Full-Stack"</mark>,
+      <mark>"AI / Computer Vision"</mark>,
+      <mark>"Cybersecurity"</mark>
+    ]
+
+    <b>def</b> <i>build</i>(idea):
+        <b>return</b> <mark>"something useful"</mark></code></pre>
+      <div class="mini-stats"><div><b>04</b><small>Projects</small></div><div><b>02</b><small>Internships</small></div><div><b>2027</b><small>Graduation</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section-pad section-line">
+  <div class="two-col">
+    <div><p class="eyebrow">01 / ABOUT</p><h2>Curious by nature.<br><em>Practical by code.</em></h2></div>
+    <div class="copy">
+      <p>I'm a Computer Science student with hands-on internship experience in MERN full-stack development and Python-based web scraping and data preprocessing. I enjoy turning requirements into working software and learning through real projects.</p>
+      <p>My interests include software engineering, cybersecurity, integrations, developer tooling, machine learning, and computer vision.</p>
+      <a class="text-link" href="https://www.linkedin.com/in/alina-hassan279/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="section-pad section-line">
+  <p class="eyebrow">02 / EXPERIENCE</p><div class="heading-row"><h2>Where I've worked</h2><span>2025—2026</span></div>
+  <div class="timeline">
+    <article class="experience reveal"><div class="date">AUG 2026<br>SEP 2026</div><div><h3>Full Stack Web Development Intern <small>· Code Room Hub</small></h3><p>Built REST APIs and backend features using Node.js, Express.js and MongoDB; developed React components and integrated them with APIs; worked on SaaS CRM and LMS tasks with authentication and role-based access control.</p><div class="tags"><span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Git</span></div></div></article>
+    <article class="experience reveal"><div class="date">JUL 2025<br>AUG 2025</div><div><h3>AI / Web Scraping Intern <small>· Secure Tech Consultancy</small></h3><p>Extracted and cleaned online data using Python, BeautifulSoup and Selenium for machine-learning workflows, implemented supervised and unsupervised models with scikit-learn, and documented code using ethical data practices.</p><div class="tags"><span>Python</span><span>BeautifulSoup</span><span>Selenium</span><span>scikit-learn</span></div></div></article>
+  </div>
+</section>
+
+<section id="projects" class="section-pad section-line">
+  <div class="heading-row"><div><p class="eyebrow">03 / SELECTED WORK</p><h2>Things I've built</h2></div><span>04 projects</span></div>
+  <div class="project-grid">
+    <article class="project featured reveal"><div class="project-art image-art"><img src="assets/project-screenshots/object-detection.svg" alt="Illustrative preview of the real-time object detection project"></div><div class="project-body"><small>01 / COMPUTER VISION</small><h3>Real-Time Object Detection</h3><p>Real-time webcam/video detection with bounding boxes, labels and confidence scores using YOLOv8, OpenCV and PyTorch.</p><div class="tags"><span>Python</span><span>YOLOv8</span><span>OpenCV</span><span>PyTorch</span></div></div></article>
+    <article class="project reveal"><div class="project-art image-art"><img src="assets/project-screenshots/rental-management.svg" alt="Illustrative preview of the rental management system"></div><div class="project-body"><small>02 / WEB DEVELOPMENT</small><h3>Rental Management System</h3><p>Web application with login, signup and role-based access for renters and property owners, including rental selection and payment tracking.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div></article>
+    <article class="project reveal"><div class="project-art image-art"><img src="assets/project-screenshots/student-database.svg" alt="Illustrative preview of the student records database"></div><div class="project-body"><small>03 / DATABASES</small><h3>Student Records Database</h3><p>Normalized relational database with primary/foreign keys and SQL operations for inserting, updating, deleting and retrieving records.</p><div class="tags"><span>MySQL</span><span>SQL</span><span>ERD</span></div></div></article>
+    <article class="project reveal"><div class="project-art image-art"><img src="assets/project-screenshots/chess.svg" alt="Illustrative preview of the C++ chess game"></div><div class="project-body"><small>04 / C++ · DSA</small><h3>Chess Game</h3><p>Two-player graphical chess game with check/checkmate logic and undo, using stacks, linked lists and a priority queue.</p><div class="tags"><span>C++</span><span>SFML</span><span>DSA</span></div></div></article>
+  </div>
+</section>
+
+<section id="skills" class="section-pad section-line">
+  <p class="eyebrow">04 / TOOLKIT</p><h2>Skills & technologies</h2>
+  <div class="skill-grid">
+    <div><h3>Languages</h3><p>Python · JavaScript · Java · C++ · HTML · CSS · SQL · Assembly</p></div>
+    <div><h3>Web</h3><p>React.js · Node.js · Express.js · REST APIs · JSON · HTTP · Authentication · RBAC</p></div>
+    <div><h3>Data & AI</h3><p>MySQL · MongoDB · scikit-learn · OpenCV · PyTorch · BeautifulSoup · Selenium</p></div>
+    <div><h3>Tools</h3><p>Git · VS Code · MySQL Workbench · Wireshark · Cisco Packet Tracer · VMware Workstation</p></div>
+  </div>
+</section>
+
+<section class="section-pad section-line education">
+  <div><p class="eyebrow">06 / EDUCATION</p><h2>Computer Science</h2></div>
+  <div class="edu-card"><div class="degree">BSc</div><h3>COMSATS University Islamabad</h3><p>Bachelor of Computer Science · 2023 — 2027</p><p class="muted">Relevant coursework: Data Structures, OOP, Database Systems, Operating Systems, Information Security, Web Development, Machine Learning, Mobile App Development, Computer Vision.</p></div>
+</section>
+
+<section id="github" class="section-pad section-line github-section">
+  <div class="heading-row"><div><p class="eyebrow">05 / GITHUB</p><h2>Code in public</h2></div><a class="text-link" href="https://github.com/alina-279" target="_blank" rel="noopener">View GitHub ↗</a></div>
+  <p class="copy github-intro">A live snapshot of my public repositories, loaded directly from GitHub. This section updates automatically as I add projects.</p>
+  <div id="githubRepos" class="repo-grid"><div class="repo-loading">Loading repositories…</div></div>
+</section>
+
+<section id="contact" class="contact section-pad">
+  <p class="eyebrow">07 / CONTACT</p><h2>Let's build something<br><em>useful.</em></h2><p>Open to internships, software projects, collaborations, and opportunities to learn.</p>
+  <a class="email-link" href="mailto:alinahassan279@gmail.com">alinahassan279@gmail.com <span>↗</span></a>
+  <div class="contact-links"><a href="https://www.linkedin.com/in/alina-hassan279/" target="_blank" rel="noopener">LinkedIn</a><span>·</span><a href="mailto:alinahassan279@gmail.com">Email</a></div>
+</section>
+</main>
+<footer><span>© <span id="year"></span> Alina Hassan</span><span>Designed & built with HTML, CSS & JavaScript</span></footer>
+<script src="script.js"></script>
+</body>
+</html>
